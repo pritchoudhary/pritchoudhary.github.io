@@ -60,4 +60,12 @@
 <loc>https://pritchoudhary.github.io/projects/pathfinding-lab/</loc>
 <priority>0.8</priority>
 </url>
+<url>
+<loc>https://pritchoudhary.github.io/projects/state-machine-workbench/</loc>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://pritchoudhary.github.io/projects/utility-ai-sandbox/</loc>
+<priority>0.8</priority>
+</url>
 </urlset>
