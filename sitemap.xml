@@ -80,4 +80,12 @@
 <loc>https://pritchoudhary.github.io/projects/procedural-terrain-lab/</loc>
 <priority>0.8</priority>
 </url>
+<url>
+<loc>https://pritchoudhary.github.io/projects/flood-fill-regions/</loc>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://pritchoudhary.github.io/projects/procedural-dungeon-builder/</loc>
+<priority>0.8</priority>
+</url>
 </urlset>

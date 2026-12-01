@@ -1,5 +1,5 @@
-:HL["/_next/static/css/89370aed517cd7fe.css","style"]
+:HL["/_next/static/css/4b3cf62ad5d4e40b.css","style"]
 :HL["/_next/static/css/606c2b6825058f4f.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"skills","h":96,"c":"$Q2"}]]
-0:{"b":"bOZNaFP8cqzyc-WsnQbmu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"b-KdSwaFNIpI_kUNi7Q2M","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
