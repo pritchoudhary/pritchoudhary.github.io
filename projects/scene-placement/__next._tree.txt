@@ -1,7 +1,7 @@
 :HL["/_next/static/css/a75635efb4a9c7b4.css","style"]
-:HL["/_next/static/css/69412c47baf043cf.css","style"]
+:HL["/_next/static/css/f9fcf374f8c5dcb6.css","style"]
 :HL["/brand/pc-editorial.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"scene-placement","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":96,"c":"$Q2"}]]
-0:{"b":"c0yDUffrY8bCHrn-8GHKZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"r5nHkkH2hPmNTvWs0gOmE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
